@@ -1,6 +1,6 @@
 Welcome to the UnityRO wiki!
 
-Getting started is as easy as [downloading Unity](https://store.unity.com/download) (we're using version `2020.1.7f1`) and grabbing an up-to-date client of your choice. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). For your conveniece we have packed all but textures and the main data [here](https://drive.google.com/file/d/1MkRNY3xx14thifGFAmqKQvUE47klQ38H/view?usp=sharing).
+Getting started is as easy as [downloading Unity](https://store.unity.com/download) (we're using version `2020.3.20f1`) and grabbing an up-to-date client of your choice. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). For your conveniece we have packed all but textures and the main data [here](https://drive.google.com/file/d/1MkRNY3xx14thifGFAmqKQvUE47klQ38H/view?usp=sharing).
 
 After that, everything is just plug n play. You'll notice that we have a `config.json` file.
 
