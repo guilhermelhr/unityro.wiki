@@ -15,4 +15,4 @@ The file should look like something like this:
 
 > It's very important to note that because of a library limitation we must provide a custom grf in order to be able to run the client with all the current features (eg: Skill windows)
 
-The same is valid for the standalone builds, but instead of being at `Assets` folder, the `config.json` will be located at `unityro_Data`
+The same is valid for the standalone builds, but instead of being at `Assets/StreamingAssets` folder, the `config.json` will be located at `unityro_Data`
