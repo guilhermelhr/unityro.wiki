@@ -3,6 +3,7 @@ Getting started is as easy as
 1. [Downloading Unity](https://store.unity.com/download) (we're using version `2022.1.5f1 (feea5ec8f162)`) 
 2. Grabbing an up-to-date client of your choice. (Google "rathena kro", first link)
 3. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). 
+4. Last but not least, a running server (we've personally chosen rAthena to code the network layer but you can also use Hercules. The packet version we're using is `20200401`)
 
 ### Goodies
 * For your convenience we have packed all but textures and the main data [here](https://drive.google.com/file/d/1MkRNY3xx14thifGFAmqKQvUE47klQ38H/view?usp=sharing).
