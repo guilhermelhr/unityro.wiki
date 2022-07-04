@@ -1,6 +1,12 @@
-Welcome to the UnityRO wiki!
+# Getting everything up and running
+Getting started is as easy as 
+1. [Downloading Unity](https://store.unity.com/download) (we're using version `2022.1.5f1 (feea5ec8f162)`) 
+2. Grabbing an up-to-date client of your choice. 
+3. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). 
 
-Getting started is as easy as [downloading Unity](https://store.unity.com/download) (we're using version `2022.1.5f1 (feea5ec8f162)`) and grabbing an up-to-date client of your choice. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). For your conveniece we have packed all but textures and the main data [here](https://drive.google.com/file/d/1MkRNY3xx14thifGFAmqKQvUE47klQ38H/view?usp=sharing).
+### Goodies
+* For your convenience we have packed all but textures and the main data [here](https://drive.google.com/file/d/1MkRNY3xx14thifGFAmqKQvUE47klQ38H/view?usp=sharing).
+* You can also find a video tutorial [here](https://youtu.be/fnuhklaMc8k)
 
 After that, everything is just plug n play. You'll notice that we have a `config.json` file inside `Assets/StreamingAssets`.
 
@@ -16,3 +22,11 @@ The file should look like something like this:
 > It's very important to note that because of a library limitation we must provide a custom grf in order to be able to run the client with all the current features (eg: Skill windows)
 
 The same is valid for the standalone builds, but instead of being at `Assets/StreamingAssets` folder, the `config.json` will be located at `unityro_Data`
+
+# Making use of Unity's file loading features
+For us to be able to make use of the `Resources` feature of Unity, which lets us load files asynchronously, we must extract data from the `grf`, convert it to a format Unity understands and then save it inside a folder called `Resources`. It's important to note that it has to be inside the first level `Assets` folder but after that you can put in whatever layout makes more sense to you as long as the assets are inside a folder called `Resources`, eg:
+* Assets/_Generated/Resources/data/textures/button.png
+* Assets/Textures/Ro/Resources/data/textures/button.png
+
+For that to work we're creating some editor time utilities that will convert assets to Unity formats. You can convert these files by going to the top menu called `UnityRO` and then selecting `Extract textures`.
+> At this moment, we're only extracting textures so the maps can load much faster. There's some work going on a separate branch that will also extract models, maps and sprites.
