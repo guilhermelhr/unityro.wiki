@@ -1,7 +1,7 @@
 # Getting everything up and running
 Getting started is as easy as 
 1. [Downloading Unity](https://store.unity.com/download) (we're using version `2022.1.5f1 (feea5ec8f162)`) 
-2. Grabbing an up-to-date client of your choice. 
+2. Grabbing an up-to-date client of your choice. (Google "rathena kro", first link)
 3. You'll also need to pack your custom grf, for that we suggest the great work @llchrisll has been doing at [ROenglishRE](https://github.com/llchrisll/ROenglishRE). 
 
 ### Goodies
